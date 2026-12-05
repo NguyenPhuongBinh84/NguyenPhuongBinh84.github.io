@@ -1,0 +1,142 @@
+[
+  {
+    "objectID": "posts/Fresh Food Access Facility Location/index.html",
+    "href": "posts/Fresh Food Access Facility Location/index.html",
+    "title": "Fresh Food Access Facility Location Model",
+    "section": "",
+    "text": "During Fall 2026, I worked with Ivy Berry on an Operations Research course project focused on improving fresh food access in food-desert areas in Fayetteville, Arkansas. We used QGIS to process geographic data and identify candidate store locations, then developed an optimization model in AMPL/CPLEX to determine which store locations could serve the largest food-desert population. The final model used 918 demand cells and 13 candidate store locations."
+  },
+  {
+    "objectID": "posts/Fresh Food Access Facility Location/index.html#team",
+    "href": "posts/Fresh Food Access Facility Location/index.html#team",
+    "title": "Fresh Food Access Facility Location Model",
+    "section": "Team",
+    "text": "Team\n\nShelly Nguyen\nIvy Berry"
+  },
+  {
+    "objectID": "posts/Fresh Food Access Facility Location/index.html#skills-used",
+    "href": "posts/Fresh Food Access Facility Location/index.html#skills-used",
+    "title": "Fresh Food Access Facility Location Model",
+    "section": "Skills Used",
+    "text": "Skills Used\n\nOperations Research\nFacility Location Modeling\nAMPL/CPLEX\nQGIS\nPython\nData Processing\nOptimization Analysis\nData Visualization"
+  },
+  {
+    "objectID": "posts/Fresh Food Access Facility Location/index.html#project-development-process",
+    "href": "posts/Fresh Food Access Facility Location/index.html#project-development-process",
+    "title": "Fresh Food Access Facility Location Model",
+    "section": "Project Development Process",
+    "text": "Project Development Process\nThe project started with the goal of improving fresh food access in food-desert areas in Fayetteville. We first worked with geographic and zoning data in QGIS to identify residential areas, commercial areas, and food-desert areas.\nAfter the food-desert areas were identified, we selected 13 possible store locations and converted the geographic data into a grid-based dataset. The final dataset contained 918 positive-population demand cells.\nWe then developed an optimization model in AMPL/CPLEX to determine which candidate store locations should be selected. During the project, our model changed from using facility opening costs and a budget to using (p), the maximum number of stores that could be selected, because reliable opening cost data were not available.\n\nIdentifying Food-Desert Areas\n\n\n\nQGIS was used to identify food-desert areas by comparing residential and commercial zones and applying the project coverage assumptions.\n\n\n\n\nPopulation Grid\n\n\n\nThe processed data were converted into 1-acre grid cells. The positive-population cells show where the estimated food-desert population is concentrated across the study area."
+  },
+  {
+    "objectID": "posts/Fresh Food Access Facility Location/index.html#key-features-and-highlights",
+    "href": "posts/Fresh Food Access Facility Location/index.html#key-features-and-highlights",
+    "title": "Fresh Food Access Facility Location Model",
+    "section": "Key Features and Highlights",
+    "text": "Key Features and Highlights\n\nOptimization Model\nThe final model used 918 demand cells and 13 candidate store locations. The objective was to maximize the estimated food-desert population served while limiting the number of selected stores.\n\n\nMain Result\nFor the main case with (p = 5), the model selected Stores 3, 5, 6, 8, and 11. These five stores served an estimated population of 1,257.339 people, which was approximately 96.49% of the total estimated food-desert population.\n\n\nSelected Store Locations for p = 5\n\n\n\nFor the main case with p = 5, the optimization model selected Stores 3, 5, 6, 8, and 11. These five locations served approximately 96.49% of the estimated food-desert population.\n\n\n\n\nPopulation Served as More Stores Are Added\n\n\n\nThe population served increases as more stores are selected, but the improvement becomes much smaller after p = 5. With five stores, the model served approximately 96.49% of the estimated food-desert population.\n\n\n\n\nEquity Extension\nWe also tested an alternative equity objective that maximized the number of positive-population grid cells covered. This showed that the population objective and equity objective could select different store locations when the number of available stores was limited."
+  },
+  {
+    "objectID": "posts/Fresh Food Access Facility Location/index.html#reflection",
+    "href": "posts/Fresh Food Access Facility Location/index.html#reflection",
+    "title": "Fresh Food Access Facility Location Model",
+    "section": "Reflection",
+    "text": "Reflection\nThis project helped me better understand how optimization can be applied to a real problem instead of only solving a small model in class. I learned how important data processing is before building the optimization model, especially when geographic data need to be converted into parameters that AMPL can use.\nOne of the biggest challenges was changing the original model when reliable facility opening cost data were not available. Instead of using a budget, we used (p), the maximum number of stores that could be selected. This helped me understand that an optimization model may need to change depending on the available data.\nI also became more confident using AMPL/CPLEX, interpreting optimization results, and comparing different objectives. The equity extension helped me see that different objectives can lead to different decisions, even when they are solving the same general problem."
+  },
+  {
+    "objectID": "posts/Fresh Food Access Facility Location/index.html#project-files",
+    "href": "posts/Fresh Food Access Facility Location/index.html#project-files",
+    "title": "Fresh Food Access Facility Location Model",
+    "section": "Project Files",
+    "text": "Project Files\n\nFinal Presentation\nOptimization Model and Code\nProject Appendix"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Shelly Nguyen",
+    "section": "",
+    "text": "I’m Phuong Binh Nguyen (Shelly Nguyen), a junior Industrial Engineering and Operations Analytics student at the University of Arkansas passionate about solving complex problems through data-driven analysis and process improvement. With technical skills in programming and analytics and experience in asset management, I enjoy optimizing systems and working collaboratively to drive efficient, practical solutions."
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Shelly Nguyen",
+    "section": "",
+    "text": "I’m Phuong Binh Nguyen (Shelly Nguyen), a junior Industrial Engineering and Operations Analytics student at the University of Arkansas passionate about solving complex problems through data-driven analysis and process improvement. With technical skills in programming and analytics and experience in asset management, I enjoy optimizing systems and working collaboratively to drive efficient, practical solutions."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Shelly Nguyen",
+    "section": "Education",
+    "text": "Education\nUniversity of Arkansas| Fayetteville, Arkansas GPA: 3.63\nBachelor of Science: Industrial Engineering and Operations Analytics\nMinor in Engineering Management\nAugust 2024 - May 2028"
+  },
+  {
+    "objectID": "index.html#skills-summary",
+    "href": "index.html#skills-summary",
+    "title": "Shelly Nguyen",
+    "section": "Skills Summary",
+    "text": "Skills Summary\nFluent in English and Vietnamese\nProgramming: Java, Python, R\nMicrosoft Project, Access, Excel, Word, and PowerPoint"
+  },
+  {
+    "objectID": "index.html#student-groups",
+    "href": "index.html#student-groups",
+    "title": "Shelly Nguyen",
+    "section": "Student Groups",
+    "text": "Student Groups\nMy extracurricular involvement includes being a memner of the Institute of Industrial and Systems Engineers (IISE), and Vietnamese Student Association (VSA)."
+  },
+  {
+    "objectID": "posts/Data Visualization/index.html",
+    "href": "posts/Data Visualization/index.html",
+    "title": "Social Media Data Visualization Project",
+    "section": "",
+    "text": "During the Spring of 2026 at the University of Arkansas in my Introduction to Industrial Engineering Class, I worked in a group with three other members to indentify a dataset called “Social Media Usage and Mental Health”, develop analytical questions based on the data, and use Excel to graph answers to these questions. Finally, creating assertion evidence slides to communicate the insights that were learned from the data about how Social Media is effecting the world.\n\n\n\n\nThe data set we used was found on the Kaggle website and is titled “Social Media Usage and Mental Health.” This data set ranges from January 1st, 2023, to July 31st, 2023. It has 5,000 rows and 9 columns. Each row in the data set has a unique user ID number in the first column. The rest of the columns include the age of the user, the user’s country, what social media platform was used as well as the content type within that platform, the daily usage minutes for each user, and the date.\nThe two unique columns in this data set are the mental fatigue level which is based on stress of the user and the engagement score which is based on how meaningful the interaction is with the content the user views (likes, comments, etc.). We were able to split this data up to answer our four questions and create Assertion-Evidence Slides based on it.\n\n\n\n\n\n\nDoes mental fatigue from media consumption increase over months?\n\n\n\nThis question is based on whether a user’s brain gets more tired, drained, or overloaded as they continue to use social media over an extended period like months rather than just one session. It is not based on how you feel after watching videos for a few hours, but instead on the long-term effects of repeated behavior on the user’s brain. This question is interesting because it connects this everyday social media consumption behavior to long-term effects. Most people can see the effects of short-term like feeling tired after scrolling for a long period of time, but the long-term effects and patterns are more difficult to notice.\n\n\n\nThe team developed the visual for the slide by narrowing down the data to the mental fatigue level and then also sorting the data into just months. Then using these two columns a pivot table was created to show the month labels and take the average mental fatigue level for each month. Using this pivot table, a time-series plot was created that shows the months versus the changing average mental fatigue level of each user. The graph was then adjusted to remove grid lines, and the color and axis were changed to make the graph more visually appealing.\n\n\n\n\n\n\nTime Series\n\n\n\n\n\n\n\n\n\nIs there a pattern between daily usage hours and engagement score?\n\n\n\nThis question asks if a user’s engagement score has a relationship between how many hours a user spends per day consuming media. Engagement scores are based on how meaningful a user’s interaction is with the content they consume; this could mean liking, commenting, or sending the post to other users. The interesting aspect of this question is because people assume that the more time users spend consuming media than they engage, but this isn’t necessarily true. More time on media could mean just passively scrolling with no engagement and this can reflect the depth of the consumption instead of just time.\n\n\n\nTo create this graph in Excel, the columns were narrowed down to engagement score, and content type, and a new column was created called average daily usage hours. The content chosen was Instagram reels. A scatter plot graph was then inserted to show the engagement score on Instagram reels compared to daily usage hours. The graph was then adjusted to remove grid lines, and the color and axis were changed to make the graph more visually appealing.\n\n\n\n\n\n\nScatter Plot\n\n\n\n\n\n\n\n\n\nIs there a certain age group that consumes more media than others?\n\n\n\nThis question asks whether media usage varies between certain age groups and specifically what age group consumes more media compared to others. This question is interesting because it can show how technology fits into different stages of a user’s life and shows generational differences. The question could also help to challenge assumptions about the younger generations’ media consumption, and it can help show how age is one of the strongest factors of media usage.\n\n\n\nUsing Excel to answer this problem, we began by narrowing down the columns to the age and country column and then filtering the country to just the United States. A histogram graph was then inserted and was then adjusted to change the x-axis to group the ages by every 10 years and to show the average number of users per age group on the y-axis. The graph was then adjusted to remove grid lines, and the color and axis were changed to make the graph more visually appealing.\n\n\n\n\n\n\nHistogram\n\n\n\n\n\n\n\n\n\nHow does the average daily time (minutes) spent differ across social media platforms?\n\n\n\nThis question compares how much time in minutes that a user spends on a certain social media platform each day and see how popular one platform is compared to the others. The interesting part of this question is based on how different social media platforms can have a certain effect on a user’s attention span causing them to spend more or less time on the platform. This question shows how design can influence a user’s behavior such as differences in the content type and layout of an app affects the brain.\n\n\n\nStarting with Excel, the data was narrowed down to two columns: platform and daily usage minutes. Using these two columns we created a pivot table that has the platform and the average daily usage minutes. Using the pivot table, a bar chart was inserted into the table to show the platform type versus the average daily usage minutes of each user on that specific platform. The graph was then adjusted to remove grid lines, and the color and axis were changed to make the graph more visually appealing.\n\n\n\n\n\n\nBar Chart"
+  },
+  {
+    "objectID": "posts/Data Visualization/index.html#introduction",
+    "href": "posts/Data Visualization/index.html#introduction",
+    "title": "Social Media Data Visualization Project",
+    "section": "",
+    "text": "During the Spring of 2026 at the University of Arkansas in my Introduction to Industrial Engineering Class, I worked in a group with three other members to indentify a dataset called “Social Media Usage and Mental Health”, develop analytical questions based on the data, and use Excel to graph answers to these questions. Finally, creating assertion evidence slides to communicate the insights that were learned from the data about how Social Media is effecting the world."
+  },
+  {
+    "objectID": "posts/Data Visualization/index.html#dataset-description",
+    "href": "posts/Data Visualization/index.html#dataset-description",
+    "title": "Social Media Data Visualization Project",
+    "section": "",
+    "text": "The data set we used was found on the Kaggle website and is titled “Social Media Usage and Mental Health.” This data set ranges from January 1st, 2023, to July 31st, 2023. It has 5,000 rows and 9 columns. Each row in the data set has a unique user ID number in the first column. The rest of the columns include the age of the user, the user’s country, what social media platform was used as well as the content type within that platform, the daily usage minutes for each user, and the date.\nThe two unique columns in this data set are the mental fatigue level which is based on stress of the user and the engagement score which is based on how meaningful the interaction is with the content the user views (likes, comments, etc.). We were able to split this data up to answer our four questions and create Assertion-Evidence Slides based on it."
+  },
+  {
+    "objectID": "posts/Data Visualization/index.html#time-series",
+    "href": "posts/Data Visualization/index.html#time-series",
+    "title": "Social Media Data Visualization Project",
+    "section": "",
+    "text": "Does mental fatigue from media consumption increase over months?\n\n\n\nThis question is based on whether a user’s brain gets more tired, drained, or overloaded as they continue to use social media over an extended period like months rather than just one session. It is not based on how you feel after watching videos for a few hours, but instead on the long-term effects of repeated behavior on the user’s brain. This question is interesting because it connects this everyday social media consumption behavior to long-term effects. Most people can see the effects of short-term like feeling tired after scrolling for a long period of time, but the long-term effects and patterns are more difficult to notice.\n\n\n\nThe team developed the visual for the slide by narrowing down the data to the mental fatigue level and then also sorting the data into just months. Then using these two columns a pivot table was created to show the month labels and take the average mental fatigue level for each month. Using this pivot table, a time-series plot was created that shows the months versus the changing average mental fatigue level of each user. The graph was then adjusted to remove grid lines, and the color and axis were changed to make the graph more visually appealing.\n\n\n\n\n\n\nTime Series"
+  },
+  {
+    "objectID": "posts/Data Visualization/index.html#scatter-plot",
+    "href": "posts/Data Visualization/index.html#scatter-plot",
+    "title": "Social Media Data Visualization Project",
+    "section": "",
+    "text": "Is there a pattern between daily usage hours and engagement score?\n\n\n\nThis question asks if a user’s engagement score has a relationship between how many hours a user spends per day consuming media. Engagement scores are based on how meaningful a user’s interaction is with the content they consume; this could mean liking, commenting, or sending the post to other users. The interesting aspect of this question is because people assume that the more time users spend consuming media than they engage, but this isn’t necessarily true. More time on media could mean just passively scrolling with no engagement and this can reflect the depth of the consumption instead of just time.\n\n\n\nTo create this graph in Excel, the columns were narrowed down to engagement score, and content type, and a new column was created called average daily usage hours. The content chosen was Instagram reels. A scatter plot graph was then inserted to show the engagement score on Instagram reels compared to daily usage hours. The graph was then adjusted to remove grid lines, and the color and axis were changed to make the graph more visually appealing.\n\n\n\n\n\n\nScatter Plot"
+  },
+  {
+    "objectID": "posts/Data Visualization/index.html#histogram",
+    "href": "posts/Data Visualization/index.html#histogram",
+    "title": "Social Media Data Visualization Project",
+    "section": "",
+    "text": "Is there a certain age group that consumes more media than others?\n\n\n\nThis question asks whether media usage varies between certain age groups and specifically what age group consumes more media compared to others. This question is interesting because it can show how technology fits into different stages of a user’s life and shows generational differences. The question could also help to challenge assumptions about the younger generations’ media consumption, and it can help show how age is one of the strongest factors of media usage.\n\n\n\nUsing Excel to answer this problem, we began by narrowing down the columns to the age and country column and then filtering the country to just the United States. A histogram graph was then inserted and was then adjusted to change the x-axis to group the ages by every 10 years and to show the average number of users per age group on the y-axis. The graph was then adjusted to remove grid lines, and the color and axis were changed to make the graph more visually appealing.\n\n\n\n\n\n\nHistogram"
+  },
+  {
+    "objectID": "posts/Data Visualization/index.html#bar-chart",
+    "href": "posts/Data Visualization/index.html#bar-chart",
+    "title": "Social Media Data Visualization Project",
+    "section": "",
+    "text": "How does the average daily time (minutes) spent differ across social media platforms?\n\n\n\nThis question compares how much time in minutes that a user spends on a certain social media platform each day and see how popular one platform is compared to the others. The interesting part of this question is based on how different social media platforms can have a certain effect on a user’s attention span causing them to spend more or less time on the platform. This question shows how design can influence a user’s behavior such as differences in the content type and layout of an app affects the brain.\n\n\n\nStarting with Excel, the data was narrowed down to two columns: platform and daily usage minutes. Using these two columns we created a pivot table that has the platform and the average daily usage minutes. Using the pivot table, a bar chart was inserted into the table to show the platform type versus the average daily usage minutes of each user on that specific platform. The graph was then adjusted to remove grid lines, and the color and axis were changed to make the graph more visually appealing.\n\n\n\n\n\n\nBar Chart"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Social Media Data Visualization Project\n\n\n\n\n\n\nMe, Caitlin Bradley, Reagan Stone, Kade Lewallen\n\n\nApr 29, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nFresh Food Access Facility Location Model\n\n\n\n\n\n\nMe, Ivy Berry\n\n\nDec 3, 2026\n\n\n\n\n\n\nNo matching items"
+  }
+]

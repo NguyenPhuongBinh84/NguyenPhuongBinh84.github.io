@@ -1,0 +1,29 @@
+{
+  "about.qmd": {
+    "about.html": "0817c453"
+  },
+  "index.qmd": {
+    "index.html": "2f98a3cc"
+  },
+  "posts/post-with-code/index.qmd": {
+    "index.html": "a1ebe462"
+  },
+  "posts/welcome/index.qmd": {
+    "index.html": "4dced4fa"
+  },
+  "projects.qmd": {
+    "projects.html": "97ed63fb"
+  },
+  "resume.qmd": {
+    "resume.html": "d8156404"
+  },
+  "posts/Data Visualization/index.qmd": {
+    "index.html": "c20161c5"
+  },
+  "posts/Fresh Food Access Facility Location/Course_Project_Nguyen_Shelly_Berry_Ivy.ipynb": {
+    "Course_Project_Nguyen_Shelly_Berry_Ivy.html": "62638310"
+  },
+  "posts/Fresh Food Access Facility Location/index.qmd": {
+    "index.html": "acc76f07"
+  }
+}
