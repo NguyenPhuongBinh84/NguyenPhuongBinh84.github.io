@@ -68,6 +68,10 @@ For the main case with (p = 5), the model selected Stores 3, 5, 6, 8, and 11. Th
 
 We also tested an alternative equity objective that maximized the number of positive-population grid cells covered. This showed that the population objective and equity objective could select different store locations when the number of available stores was limited.
 
+### Original Model vs. Equity Model
+
+![The population-based model and equity model produce different results when the number of available stores is limited. The original model prioritizes total population served, while the equity model prioritizes the number of positive-population grid cells covered.](picture 5.jpeg)
+
 ## Reflection
 
 This project helped me better understand how optimization can be applied to a real problem instead of only solving a small model in class. I learned how important data processing is before building the optimization model, especially when geographic data need to be converted into parameters that AMPL can use.
