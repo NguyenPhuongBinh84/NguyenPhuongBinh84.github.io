@@ -49,6 +49,69 @@
     "text": "Project Files\n\nFinal Presentation\nOptimization Model and Code\nProject Appendix"
   },
   {
+    "objectID": "posts/Airport Departure Time Planner/index.html",
+    "href": "posts/Airport Departure Time Planner/index.html",
+    "title": "Airport Departure Time Planner",
+    "section": "",
+    "text": "The Airport Departure Time Planner is a Java and Vaadin application designed to help travelers determine what time they should leave for the airport.\nThe program combines driving time, TSA/security time, parking or drop-off time, airport traffic, weather conditions, and uncertainty to recommend a leave time.\nIt also includes a flight delay prediction model that estimates the probability that a flight will depart at least 15 minutes late."
+  },
+  {
+    "objectID": "posts/Airport Departure Time Planner/index.html#project-summary",
+    "href": "posts/Airport Departure Time Planner/index.html#project-summary",
+    "title": "Airport Departure Time Planner",
+    "section": "",
+    "text": "The Airport Departure Time Planner is a Java and Vaadin application designed to help travelers determine what time they should leave for the airport.\nThe program combines driving time, TSA/security time, parking or drop-off time, airport traffic, weather conditions, and uncertainty to recommend a leave time.\nIt also includes a flight delay prediction model that estimates the probability that a flight will depart at least 15 minutes late."
+  },
+  {
+    "objectID": "posts/Airport Departure Time Planner/index.html#team-members",
+    "href": "posts/Airport Departure Time Planner/index.html#team-members",
+    "title": "Airport Departure Time Planner",
+    "section": "Team Members",
+    "text": "Team Members\n\nShelly Nguyen\nKaleb Rudolph\nIvy Berry"
+  },
+  {
+    "objectID": "posts/Airport Departure Time Planner/index.html#skills-used",
+    "href": "posts/Airport Departure Time Planner/index.html#skills-used",
+    "title": "Airport Departure Time Planner",
+    "section": "Skills Used",
+    "text": "Skills Used\n\nJava programming\nVaadin user interface\nCustom Java classes and methods\nGoogle Routes API\nOpenSky API\nNational Weather Service API\nMonte Carlo simulation\nSMILE Random Forest\nOpenCSV and Tablesaw\nGitHub collaboration"
+  },
+  {
+    "objectID": "posts/Airport Departure Time Planner/index.html#project-development-process",
+    "href": "posts/Airport Departure Time Planner/index.html#project-development-process",
+    "title": "Airport Departure Time Planner",
+    "section": "Project Development Process",
+    "text": "Project Development Process\nOur original goal was to create a program that could recommend what time a traveler should leave for the airport instead of only relying on driving time.\nDuring development, the project expanded to include live driving information, TSA estimates, parking or drop-off time, weather conditions, airport traffic, Monte Carlo simulation, and flight delay prediction.\nOne of the biggest challenges was connecting different APIs and handling missing data. We also had to make sure the backend calculations worked correctly before connecting everything to the Vaadin interface.\nBy the end of the project, we were able to combine all of these parts into one interface that gives the user a recommended leave time and additional information about their trip."
+  },
+  {
+    "objectID": "posts/Airport Departure Time Planner/index.html#final-user-interface",
+    "href": "posts/Airport Departure Time Planner/index.html#final-user-interface",
+    "title": "Airport Departure Time Planner",
+    "section": "Final User Interface",
+    "text": "Final User Interface\nThe final interface allows the user to enter all important trip information in one place, including the starting address, departure airport, destination airport, airline, flight time, TSA PreCheck, arrival method, and desired probability.\n\n\n\nAirport Departure Time Planner input screen\n\n\n\nOutput and Recommendation\nThe output section organizes the results into different categories so the user can quickly understand the trip conditions and the final recommendation.\n\n\n\nAirport Departure Time Planner output screen"
+  },
+  {
+    "objectID": "posts/Airport Departure Time Planner/index.html#key-features",
+    "href": "posts/Airport Departure Time Planner/index.html#key-features",
+    "title": "Airport Departure Time Planner",
+    "section": "Key Features",
+    "text": "Key Features\nOne of the main features of the project is the Monte Carlo simulation used to estimate total trip time under uncertainty. The simulation considers driving time, TSA/security time, and parking or drop-off time.\n\nMonte Carlo Simulation\nThe program uses a triangular distribution to generate possible travel times between the minimum, most likely, and maximum values. This allows the program to represent uncertainty instead of using only one fixed travel time.\n\n\n\nMonte Carlo simulation code\n\n\nThe program also connects to multiple external services, including Google Routes for traffic-aware driving time, OpenSky for airport traffic, and the National Weather Service for weather conditions.\nAnother feature is the flight delay prediction model. The model uses historical flight data and a SMILE Random Forest model to estimate the probability that a flight will depart at least 15 minutes late.\n\n\nFlight Delay Prediction\nThe program uses a SMILE Random Forest model trained with historical flight data. The model uses information such as airport, airline, departure time, distance, congestion, holiday period, and weather conditions to estimate the probability of a flight delay.\n\n\n\nRandom Forest flight delay prediction code"
+  },
+  {
+    "objectID": "posts/Airport Departure Time Planner/index.html#industrial-engineering-connection",
+    "href": "posts/Airport Departure Time Planner/index.html#industrial-engineering-connection",
+    "title": "Airport Departure Time Planner",
+    "section": "Industrial Engineering Connection",
+    "text": "Industrial Engineering Connection\nThis project applies Industrial Engineering concepts by combining uncertainty, simulation, data analysis, and decision support. The Monte Carlo simulation helps represent the uncertainty in travel time, TSA time, and airport arrival time.\nThe final recommendation helps the user make a more informed decision about when to leave for the airport based on multiple sources of information instead of using only one fixed estimate."
+  },
+  {
+    "objectID": "posts/Airport Departure Time Planner/index.html#reflection",
+    "href": "posts/Airport Departure Time Planner/index.html#reflection",
+    "title": "Airport Departure Time Planner",
+    "section": "Reflection",
+    "text": "Reflection\nThis project helped me improve my Java programming, debugging, teamwork, and problem-solving skills. I also learned how to connect different APIs and combine multiple parts of a program into one complete application.\nOne part I am most proud of is helping build and improve the airport departure planner, especially the API connections, simulation, interface, and debugging process.\nThis project also helped me become more confident using GitHub with a team and solving problems when different parts of the program did not work as expected."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Shelly Nguyen",
@@ -137,6 +200,6 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Social Media Data Visualization Project\n\n\n\n\n\n\nMe, Caitlin Bradley, Reagan Stone, Kade Lewallen\n\n\nApr 29, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nFresh Food Access Facility Location Model\n\n\n\n\n\n\nMe, Ivy Berry\n\n\nDec 3, 2026\n\n\n\n\n\n\nNo matching items"
+    "text": "Social Media Data Visualization Project\n\n\n\n\n\n\nMe, Caitlin Bradley, Reagan Stone, Kade Lewallen\n\n\nApr 29, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nFresh Food Access Facility Location Model\n\n\n\n\n\n\nMe, Ivy Berry\n\n\nDec 3, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nAirport Departure Time Planner\n\n\n\n\n\n\nMe, Kaleb Rudolph, Ivy Berry\n\n\nDec 7, 2026\n\n\n\n\n\n\nNo matching items"
   }
 ]

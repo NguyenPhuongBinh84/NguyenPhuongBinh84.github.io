@@ -1,0 +1,90 @@
+---
+title: "Airport Departure Time Planner"
+author: "Me, Kaleb Rudolph, Ivy Berry"
+date: "2026-12-07"
+categories: [Computing II, Java, Vaadin, Simulation, Machine Learning]
+image: "airport-planner-cover.jpg"
+---
+
+## Project Summary
+
+The Airport Departure Time Planner is a Java and Vaadin application designed to help travelers determine what time they should leave for the airport.
+
+The program combines driving time, TSA/security time, parking or drop-off time, airport traffic, weather conditions, and uncertainty to recommend a leave time.
+
+It also includes a flight delay prediction model that estimates the probability that a flight will depart at least 15 minutes late.
+
+## Team Members
+
+- Shelly Nguyen
+- Kaleb Rudolph
+- Ivy Berry
+
+## Skills Used
+
+- Java programming
+- Vaadin user interface
+- Custom Java classes and methods
+- Google Routes API
+- OpenSky API
+- National Weather Service API
+- Monte Carlo simulation
+- SMILE Random Forest
+- OpenCSV and Tablesaw
+- GitHub collaboration
+
+## Project Development Process
+
+Our original goal was to create a program that could recommend what time a traveler should leave for the airport instead of only relying on driving time.
+
+During development, the project expanded to include live driving information, TSA estimates, parking or drop-off time, weather conditions, airport traffic, Monte Carlo simulation, and flight delay prediction.
+
+One of the biggest challenges was connecting different APIs and handling missing data. We also had to make sure the backend calculations worked correctly before connecting everything to the Vaadin interface.
+
+By the end of the project, we were able to combine all of these parts into one interface that gives the user a recommended leave time and additional information about their trip.
+
+## Final User Interface
+
+The final interface allows the user to enter all important trip information in one place, including the starting address, departure airport, destination airport, airline, flight time, TSA PreCheck, arrival method, and desired probability.
+
+![Airport Departure Time Planner input screen](input-screen.jpeg)
+
+### Output and Recommendation
+
+The output section organizes the results into different categories so the user can quickly understand the trip conditions and the final recommendation.
+
+![Airport Departure Time Planner output screen](output-screen.jpeg)
+
+## Key Features
+
+One of the main features of the project is the Monte Carlo simulation used to estimate total trip time under uncertainty. The simulation considers driving time, TSA/security time, and parking or drop-off time.
+
+### Monte Carlo Simulation
+
+The program uses a triangular distribution to generate possible travel times between the minimum, most likely, and maximum values. This allows the program to represent uncertainty instead of using only one fixed travel time.
+
+![Monte Carlo simulation code](monte-carlo-code.png)
+
+The program also connects to multiple external services, including Google Routes for traffic-aware driving time, OpenSky for airport traffic, and the National Weather Service for weather conditions.
+
+Another feature is the flight delay prediction model. The model uses historical flight data and a SMILE Random Forest model to estimate the probability that a flight will depart at least 15 minutes late.
+
+### Flight Delay Prediction
+
+The program uses a SMILE Random Forest model trained with historical flight data. The model uses information such as airport, airline, departure time, distance, congestion, holiday period, and weather conditions to estimate the probability of a flight delay.
+
+![Random Forest flight delay prediction code](delay-prediction-code.png)
+
+## Industrial Engineering Connection
+
+This project applies Industrial Engineering concepts by combining uncertainty, simulation, data analysis, and decision support. The Monte Carlo simulation helps represent the uncertainty in travel time, TSA time, and airport arrival time.
+
+The final recommendation helps the user make a more informed decision about when to leave for the airport based on multiple sources of information instead of using only one fixed estimate.
+
+## Reflection
+
+This project helped me improve my Java programming, debugging, teamwork, and problem-solving skills. I also learned how to connect different APIs and combine multiple parts of a program into one complete application.
+
+One part I am most proud of is helping build and improve the airport departure planner, especially the API connections, simulation, interface, and debugging process.
+
+This project also helped me become more confident using GitHub with a team and solving problems when different parts of the program did not work as expected.
